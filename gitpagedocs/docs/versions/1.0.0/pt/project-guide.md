@@ -1,6 +1,6 @@
 # firebase-saas-auth: Contexto e fluxos do projeto
 
-GitPageDocs **0.0.32** · 1.0.0 · 2026-11-24
+GitPageDocs **0.0.32** · 1.0.0 · 2026-11-29
 
 ## Contexto
 
